@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/nixos.org) (preloaded format=pdflatex 1980.1.1)  20 NOV 2026 17:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/nixos.org) (preloaded format=pdflatex 1980.1.1)  1 DEC 2026 01:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -345,18 +345,18 @@ LaTeX Font Warning: Font shape `OT1/qcs/m/sl' in size <10> not available
 (Font)              Font shape `OT1/qcs/m/it' tried instead on input line 143.
 
 [3]
-Underfull \hbox (badness 10000) in paragraph at lines 174--178
+Underfull \hbox (badness 10000) in paragraph at lines 173--177
 
  []
 
 [4]
-Underfull \hbox (badness 10000) in paragraph at lines 192--196
+Underfull \hbox (badness 10000) in paragraph at lines 191--195
 
  []
 
 [5] [6
 
-] [7] [8] (.aux/main.aux)
+] [7] [8] [9] (.aux/main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -376,10 +376,10 @@ ihrw479rd6-texlive-combined-2025-texmfdist/fonts/type1/public/tex-gyre/qcsb.pfb
 ></nix/store/07jmfjcx98mfa3l654m4wzihrw479rd6-texlive-combined-2025-texmfdist/f
 onts/type1/public/tex-gyre/qcsr.pfb></nix/store/07jmfjcx98mfa3l654m4wzihrw479rd
 6-texlive-combined-2025-texmfdist/fonts/type1/public/tex-gyre/qcsri.pfb>
-Output written on .aux/main.pdf (8 pages, 106555 bytes).
+Output written on .aux/main.pdf (9 pages, 109389 bytes).
 PDF statistics:
- 52 PDF objects out of 1000 (max. 8388607)
- 33 compressed objects within 1 object stream
+ 55 PDF objects out of 1000 (max. 8388607)
+ 35 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 
